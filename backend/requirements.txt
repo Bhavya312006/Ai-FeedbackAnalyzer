@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+transformers
+torch
+sentencepiece
+accelerate
+keybert
+yake
+gensim
+spacy
+pandas
+python-multipart
+scikit-learn
+scipy
